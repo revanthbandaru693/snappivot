@@ -1,6 +1,3 @@
-# snappivot
-Blender add-on for setting object origins: one-click bounding-box pivots and manual placement with live vertex, edge, midpoint and face snapping.
-
 # SnapPivot
 
 A Blender add-on for placing an object's pivot (origin) quickly and precisely, without moving the mesh.
@@ -43,6 +40,10 @@ Press **N** in the 3D Viewport and open the **SnapPivot** tab. Select an object,
 | Enter | Save |
 | Esc / Right click | Cancel |
 
+## Author
+
+[revanthbandaru693](https://github.com/revanthbandaru693) · revanthbandaru11@gmail.com
+
 ## License
 
-GPL-3.0-or-later
+GPL-3.0-or-later. See [LICENSE](LICENSE).
