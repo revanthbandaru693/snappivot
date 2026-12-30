@@ -1,38 +1,39 @@
 # SnapPivot
 
-A Blender add-on for placing an object's pivot (origin) quickly and precisely, without moving the mesh.
+Set an object's pivot (origin) in Blender in one click, or place it exactly with live snapping. The mesh doesn't move.
 
-## Features
+**[⬇ Download the latest release](../../releases/latest)** · Blender 4.2 or newer
 
-- **One-click pivots:** Top, Bottom, Left, Right, Front, Back or Center of the local bounding box, for one or many selected objects
-- **Manual pivot mode:** click or drag to place the pivot on the active object
-- **Live snapping (meshes):** vertex, edge, edge midpoint and face
-- **Axis lock:** drag the X, Y or Z arrow to move along a local axis
-- **Visual guides:** pivot gizmo, snap highlights, guide line and status bar
-- **Object and Edit Mode** support
-- **Export prep:** apply rotation and scale in one click
+![Manual pivot mode with face snapping](manual-mode.png)
 
-## Requirements
+## Install
 
-Blender 4.2 or newer
-
-## Installation
-
-1. Download `snappivot-1.1.0.zip` from Releases (don't unzip it).
+1. Download `snappivot-1.1.0.zip` from the release page. **Don't unzip it.**
 2. In Blender, open **Edit → Preferences → Get Extensions**.
 3. Open the menu at the top right and choose **Install from Disk…**
 4. Select the zip.
+5. In the 3D Viewport, press **N** and open the **SnapPivot** tab.
 
-## Usage
+## One-click pivot
 
-Press **N** in the 3D Viewport and open the **SnapPivot** tab. Select an object, then use a position button or **Edit Manual Pivot**.
+Select one or more objects and press a button. Positions come from each object's local bounding box, so the pivot can sit just outside the mesh.
 
-### Manual mode controls
+![The seven pivot positions](pivot-positions.png)
 
-| Input | Action |
+## Manual pivot
+
+1. Select an object and click **Edit Manual Pivot**.
+2. Click or drag to place the pivot, or drag an X / Y / Z arrow to move along one axis.
+3. Press **Enter** to save or **Esc** to cancel.
+
+### Snapping
+
+![Vertex, edge and face snapping](snap-modes.png)
+
+Edge midpoint snapping is also available. Snapping works on mesh objects.
+
+| Key | Action |
 |---|---|
-| Left click / drag | Place pivot with snapping |
-| Drag X / Y / Z arrow | Move along that axis |
 | V / E / F / M | Snap to vertex / edge / face / midpoint |
 | Shift + V / E / F / M | Combine snap modes |
 | S | Turn snapping on or off |
@@ -40,10 +41,14 @@ Press **N** in the 3D Viewport and open the **SnapPivot** tab. Select an object,
 | Enter | Save |
 | Esc / Right click | Cancel |
 
+## Export prep
+
+**Apply Rotation + Scale** applies both to the selected objects before export.
+
 ## Author
 
 [revanthbandaru693](https://github.com/revanthbandaru693) · revanthbandaru11@gmail.com
 
 ## License
 
-GPL-3.0-or-later. See [LICENSE](LICENSE).
+[GPL-3.0-or-later](LICENSE)
